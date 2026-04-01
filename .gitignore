@@ -9,3 +9,4 @@ __pycache__/
 # 忽略 Excel 数据
 data/*.xls
 data/*.xlsx
+node_modules/
